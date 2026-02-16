@@ -1,0 +1,48 @@
+// Slow opacity fade
+.slow-opacity-fade-enter-from,
+.slow-opacity-fade-leave-to {
+  opacity: 0;
+}
+.slow-opacity-fade-enter-active,
+.slow-opacity-fade-leave-active {
+  transition: opacity 0.5s ease;
+}
+
+// Slow horizontal fade
+.slow-horizontal-fade-enter-from {
+  opacity: 0;
+  transform: translateX(-30px);
+}
+.slow-horizontal-fade-leave-to {
+  opacity: 0;
+  transform: translateX(30px);
+}
+.slow-horizontal-fade-enter-active,
+.slow-horizontal-fade-leave-active {
+  transition: all 0.5s ease;
+}
+
+// Slow vertical fade
+.slow-vertical-fade-enter-from {
+  opacity: 0;
+  transform: translateY(-30px);
+}
+.slow-vertical-fade-leave-to {
+  opacity: 0;
+  transform: translateY(30px);
+}
+.slow-vertical-fade-enter-active,
+.slow-vertical-fade-leave-active {
+  transition: all 0.5s ease;
+}
+
+// Settings slide
+.settings-slide-enter-from,
+.settings-slide-leave-to {
+  transform: translateY(-100%);
+  opacity: 0;
+}
+.settings-slide-enter-active,
+.settings-slide-leave-active {
+  transition: all 0.3s ease;
+}
